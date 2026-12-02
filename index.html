@@ -1,9 +1,8 @@
 <!DOCTYPE html>
-<html lang="pt-BR">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Sorteador de Cartas & Campeões — Edição CBLOW</title>
+<html lang="pt-BR"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sorteador de Cartas &amp; Campeões — Edição CBLOW</title>
   <style>
     :root {
       --bg-app: #080b10;
@@ -1049,19 +1048,19 @@
     <header>
       <div class="brand">
         <h1>Sorteador CBLOW</h1>
-        <span class="session-pill" id="session-status">6 disponíveis na sessão</span>
+        <span class="session-pill" id="session-status">5 de 5 disponíveis na sessão</span>
       </div>
 
       <nav class="nav-controls">
-        <button type="button" class="tab-btn active" data-tab="roulette">🎰 Roleta de Cartas</button>
+        <button type="button" class="tab-btn" data-tab="roulette">🎰 Roleta de Cartas</button>
         <button type="button" class="tab-btn" data-tab="champions">⚔️ Campeões</button>
-        <button type="button" class="tab-btn" data-tab="manager">🃏 Baralho (<span id="nav-count">0</span>)</button>
+        <button type="button" class="tab-btn active" data-tab="manager">🃏 Baralho (<span id="nav-count">5</span>)</button>
         <button type="button" class="action-btn" id="btn-sound">🔊 Som Ativo</button>
       </nav>
     </header>
 
     <!-- ================= ABA 1: ROLETA DE CARTAS + HISTÓRICO ================= -->
-    <section id="view-roulette" class="view-section active">
+    <section id="view-roulette" class="view-section">
       <div class="roulette-stage">
         <div class="roulette-wrapper">
           <div class="center-needle"></div>
@@ -1077,9 +1076,7 @@
           <div class="history-header">
             <h2>Cartas Sorteadas na Sessão (<span id="history-count">0</span>)</h2>
           </div>
-          <div class="history-list" id="history-list">
-            <span class="history-empty">Nenhuma carta sorteada ainda nesta sessão.</span>
-          </div>
+          <div class="history-list" id="history-list"><span class="history-empty">Nenhuma carta sorteada ainda nesta sessão.</span></div>
         </div>
       </div>
     </section>
@@ -1090,7 +1087,7 @@
         <div class="champ-controls-group">
           <div class="control-box">
             <label for="champ-qty">Quantidade</label>
-            <input type="number" id="champ-qty" min="1" max="10" value="5" />
+            <input type="number" id="champ-qty" min="1" max="10" value="5">
           </div>
 
           <div class="control-box">
@@ -1106,7 +1103,7 @@
             <label for="champ-mode">Formato de Exibição</label>
             <select id="champ-mode">
               <option value="free">Aleatório Livre</option>
-              <option value="roles" selected>Com Rotas (Top / Jg / Mid / Adc / Sup)</option>
+              <option value="roles" selected="">Com Rotas (Top / Jg / Mid / Adc / Sup)</option>
               <option value="teams">Dividido: Time Azul vs. Time Vermelho</option>
             </select>
           </div>
@@ -1126,9 +1123,9 @@
 
       <div class="pool-panel">
         <div class="pool-header">
-          <h3>Pool de Campeões Disponíveis (<span id="pool-active-count">0</span> / <span id="pool-total-count">0</span>) — Clique para banir/desativar</h3>
+          <h3>Pool de Campeões Disponíveis (<span id="pool-active-count">173</span> / <span id="pool-total-count">173</span>) — Clique para banir/desativar</h3>
           <div class="pool-filters">
-            <input type="text" id="champ-search" placeholder="Buscar campeão..." />
+            <input type="text" id="champ-search" placeholder="Buscar campeão...">
             <button type="button" class="mini-btn" id="btn-unban-all">Ativar Todos</button>
           </div>
         </div>
@@ -1137,37 +1134,37 @@
     </section>
 
     <!-- ================= ABA 3: GERENCIADOR DE CARTAS ================= -->
-    <section id="view-manager" class="view-section">
+    <section id="view-manager" class="view-section active">
       <div class="layout-grid">
         <aside class="panel">
           <h2 id="form-title">Nova Carta</h2>
           <form id="card-form">
-            <input type="hidden" id="edit-id" value="" />
+            <input type="hidden" id="edit-id" value="">
 
             <div class="form-group">
               <label for="titulo">Nome da Carta</label>
-              <input type="text" id="titulo" placeholder="Ex: All Random na Rankeada" required />
+              <input type="text" id="titulo" placeholder="Ex: All Random na Rankeada" required="">
             </div>
 
             <div class="form-row">
               <div class="form-group">
                 <label for="tag">Categoria / Subtítulo</label>
-                <input type="text" id="tag" value="EFEITO ESPECIAL" required />
+                <input type="text" id="tag" value="EFEITO ESPECIAL" required="">
               </div>
               <div class="form-group">
                 <label for="cor">Cor Borda</label>
-                <input type="color" id="cor" value="#8b5cf6" />
+                <input type="color" id="cor" value="#8b5cf6">
               </div>
             </div>
 
             <div class="form-group">
               <label for="icone">Emoji ou URL de Imagem</label>
-              <input type="text" id="icone" value="🃏" required />
+              <input type="text" id="icone" value="🃏" required="">
             </div>
 
             <div class="form-group">
               <label for="descricao">Descrição do Efeito</label>
-              <textarea id="descricao" rows="3" placeholder="Explique o efeito da carta..." required></textarea>
+              <textarea id="descricao" rows="3" placeholder="Explique o efeito da carta..." required=""></textarea>
             </div>
 
             <button type="submit" class="btn btn-primary" id="btn-submit-card">+ Adicionar ao Baralho</button>
@@ -1184,7 +1181,7 @@
 
         <main>
           <div class="cards-header">
-            <h2>Cartas Cadastradas (<span id="card-count">0</span>)</h2>
+            <h2>Cartas Cadastradas (<span id="card-count">5</span>)</h2>
           </div>
           <div id="cards-grid" class="cards-grid"></div>
         </main>
@@ -1215,56 +1212,48 @@
     const SESSION_KEY = 'cblow_session_drawn_v1';
 
     /* === INICIO_DECK_OFICIAL === */
-    const DECK_VERSION = "v1";
+    const DECK_VERSION = "v_1796254658383";
     const DEFAULT_CARDS = [
-      {
-        "id": "1",
-        "titulo": "All Random Rankeada",
-        "tag": "CAOS TOTAL",
-        "icone": "🎲",
-        "cor": "#f59e0b",
-        "descricao": "Todos os jogadores devem jogar com campeões sorteados aleatoriamente na aba Campeões!"
-      },
-      {
-        "id": "2",
-        "titulo": "Draft Invertido",
-        "tag": "CAOS NO DRAFT",
-        "icone": "🔄",
-        "cor": "#a855f7",
-        "descricao": "Cada equipe escolhe os 5 campeões que o time adversário será obrigado a jogar."
-      },
-      {
-        "id": "3",
-        "titulo": "Voz por Proximidade",
-        "tag": "COMUNICAÇÃO",
-        "icone": "🎙️",
-        "cor": "#06b6d4",
-        "descricao": "Os jogadores só podem se comunicar quando seus personagens estiverem próximos no mapa."
-      },
-      {
-        "id": "4",
-        "titulo": "Coach Presidencial",
-        "tag": "ESTRATÉGIA",
-        "icone": "👔",
-        "cor": "#3b82f6",
-        "descricao": "O técnico permanece na chamada durante toda a partida dando calls em tempo real."
-      },
-      {
-        "id": "5",
-        "titulo": "Troca de Lanes",
-        "tag": "IMPROVISO",
-        "icone": "🔀",
-        "cor": "#10b981",
-        "descricao": "Após o fim do draft, os jogadores devem trocar de rota/função entre si."
-      },
-      {
-        "id": "6",
-        "titulo": "Sem Ultimate",
-        "tag": "DESAFIO EXTREMO",
-        "icone": "🚫",
-        "cor": "#ef4444",
-        "descricao": "É estritamente proibido usar a habilidade Ultimate (R) nos primeiros 15 minutos."
-      }
+          {
+                "id": "1",
+                "titulo": "All Random Rankeada",
+                "tag": "CAOS TOTAL",
+                "icone": "🎲",
+                "cor": "#f59e0b",
+                "descricao": "Todos os jogadores devem jogar com campeões sorteados aleatoriamente na aba Campeões!"
+          },
+          {
+                "id": "6",
+                "titulo": "Sem Ultimate",
+                "tag": "DESAFIO EXTREMO",
+                "icone": "🚫",
+                "cor": "#ef4444",
+                "descricao": "É estritamente proibido usar a habilidade Ultimate (R) nos primeiros 15 minutos."
+          },
+          {
+                "id": "1796254561641",
+                "titulo": "Draft Chumbus",
+                "tag": "NÍVEL HARD",
+                "cor": "#8b5cf6",
+                "icone": "👹",
+                "descricao": "O player com o menor elo da call deverá fazer todo o draft sem a intervenção dos companheiros"
+          },
+          {
+                "id": "1796254611092",
+                "titulo": "ABCDraft",
+                "tag": "DESAFIO SIMPLES",
+                "cor": "#5fecf7",
+                "icone": "🔠",
+                "descricao": "Uma letra é sorteada. Só podem ser escolhidos campeões com aquela letra. (Caso não haja campeões suficientes, inclua a letra anterior e a próxima)"
+          },
+          {
+                "id": "1796254642386",
+                "titulo": "Invasão do Isaco",
+                "tag": "HABILIDADE À PROVA",
+                "cor": "#0e5d09",
+                "icone": "⚧️",
+                "descricao": "O Draft deve ser feito apenas com os \"mains\" do Isaco. \nGP ou Pantheon (Top), RekSai (JG), Qyianna (Mid), Samira (Adc), Pyke ou Elise (Supp)."
+          }
     ];
     /* === FIM_DECK_OFICIAL === */
 
@@ -2005,5 +1994,6 @@
     populateIdleTrack();
     loadChampionsFromRiot();
   </script>
-</body>
-</html>
+
+
+</body></html>
