@@ -495,7 +495,6 @@
       cursor: not-allowed;
     }
 
-    /* Palco dos Campeões Sorteados */
     .champ-stage {
       background: radial-gradient(circle at top, #151d2e 0%, #0b0e15 100%);
       border: 1px solid var(--border-subtle);
@@ -540,13 +539,8 @@
       padding: 1.25rem;
     }
 
-    .team-column.blue {
-      border-top: 3px solid var(--blue-team);
-    }
-
-    .team-column.red {
-      border-top: 3px solid var(--red-team);
-    }
+    .team-column.blue { border-top: 3px solid var(--blue-team); }
+    .team-column.red { border-top: 3px solid var(--red-team); }
 
     .team-title {
       font-size: 0.9rem;
@@ -592,14 +586,8 @@
     }
 
     @keyframes popIn {
-      from {
-        opacity: 0;
-        transform: scale(0.75) translateY(12px);
-      }
-      to {
-        opacity: 1;
-        transform: scale(1) translateY(0);
-      }
+      from { opacity: 0; transform: scale(0.75) translateY(12px); }
+      to { opacity: 1; transform: scale(1) translateY(0); }
     }
 
     .champ-role-badge {
@@ -667,7 +655,6 @@
       border-color: var(--gold);
     }
 
-    /* Pool de Campeões (Banimentos / Filtros) */
     .pool-panel {
       background: var(--bg-panel);
       border: 1px solid var(--border-subtle);
@@ -743,9 +730,7 @@
       user-select: none;
     }
 
-    .pool-item:hover {
-      border-color: var(--accent);
-    }
+    .pool-item:hover { border-color: var(--accent); }
 
     .pool-item.banned {
       opacity: 0.28;
@@ -829,29 +814,10 @@
                   inset 0 0 35px color-mix(in srgb, var(--card-color, #6366f1) 25%, transparent);
     }
 
-    .reveal-card .card-tag {
-      font-size: 0.85rem;
-      margin-bottom: 1.25rem;
-    }
-
-    .reveal-card .card-visual {
-      width: 112px;
-      height: 112px;
-      font-size: 3.4rem;
-      margin-bottom: 1.25rem;
-      border-width: 2px;
-    }
-
-    .reveal-card .card-title {
-      font-size: 1.75rem;
-      margin-bottom: 0.85rem;
-    }
-
-    .reveal-card .card-desc {
-      font-size: 1.02rem;
-      line-height: 1.55;
-      color: #cbd5e1;
-    }
+    .reveal-card .card-tag { font-size: 0.85rem; margin-bottom: 1.25rem; }
+    .reveal-card .card-visual { width: 112px; height: 112px; font-size: 3.4rem; margin-bottom: 1.25rem; border-width: 2px; }
+    .reveal-card .card-title { font-size: 1.75rem; margin-bottom: 0.85rem; }
+    .reveal-card .card-desc { font-size: 1.02rem; line-height: 1.55; color: #cbd5e1; }
 
     .modal-actions {
       display: flex;
@@ -873,23 +839,11 @@
       transition: transform 0.15s, background 0.2s;
     }
 
-    .btn-close-modal {
-      background: #fff;
-      color: #090c12;
-    }
+    .btn-close-modal { background: #fff; color: #090c12; }
+    .btn-close-modal:hover { background: #e2e8f0; }
 
-    .btn-close-modal:hover {
-      background: #e2e8f0;
-    }
-
-    .btn-goto-champs {
-      background: linear-gradient(135deg, #f59e0b 0%, #d97706 100%);
-      color: #090c12;
-    }
-
-    .btn-goto-champs:hover {
-      filter: brightness(1.08);
-    }
+    .btn-goto-champs { background: linear-gradient(135deg, #f59e0b 0%, #d97706 100%); color: #090c12; }
+    .btn-goto-champs:hover { filter: brightness(1.08); }
 
     /* ================= GERENCIADOR DE CARTAS ================= */
     .layout-grid {
@@ -900,9 +854,7 @@
     }
 
     @media (max-width: 900px) {
-      .layout-grid {
-        grid-template-columns: 1fr;
-      }
+      .layout-grid { grid-template-columns: 1fr; }
     }
 
     .panel {
@@ -912,21 +864,10 @@
       padding: 1.5rem;
     }
 
-    .panel h2 {
-      font-size: 1.1rem;
-      margin-bottom: 1.25rem;
-    }
+    .panel h2 { font-size: 1.1rem; margin-bottom: 1.25rem; }
 
-    .form-group {
-      margin-bottom: 1rem;
-    }
-
-    .form-group label {
-      display: block;
-      font-size: 0.85rem;
-      color: var(--text-muted);
-      margin-bottom: 0.4rem;
-    }
+    .form-group { margin-bottom: 1rem; }
+    .form-group label { display: block; font-size: 0.85rem; color: var(--text-muted); margin-bottom: 0.4rem; }
 
     .form-group input,
     .form-group textarea {
@@ -941,9 +882,7 @@
     }
 
     .form-group input:focus,
-    .form-group textarea:focus {
-      border-color: var(--accent);
-    }
+    .form-group textarea:focus { border-color: var(--accent); }
 
     .form-row {
       display: grid;
@@ -951,11 +890,7 @@
       gap: 0.75rem;
     }
 
-    .form-group input[type="color"] {
-      padding: 0.2rem;
-      height: 40px;
-      cursor: pointer;
-    }
+    .form-group input[type="color"] { padding: 0.2rem; height: 40px; cursor: pointer; }
 
     .btn {
       width: 100%;
@@ -967,10 +902,8 @@
       cursor: pointer;
     }
 
-    .btn-primary {
-      background: var(--accent);
-      color: #fff;
-    }
+    .btn-primary { background: var(--accent); color: #fff; }
+    .btn-primary:hover { background: var(--accent-hover); }
 
     .btn-ghost {
       background: transparent;
@@ -978,6 +911,44 @@
       color: var(--text-muted);
       margin-top: 0.5rem;
       font-size: 0.85rem;
+    }
+
+    .btn-ghost:hover {
+      border-color: var(--text-muted);
+      color: var(--text-main);
+    }
+
+    /* Bloco de Exportação do Código-Fonte */
+    .export-box {
+      margin-top: 1.5rem;
+      padding-top: 1.25rem;
+      border-top: 1px solid var(--border-subtle);
+    }
+
+    .export-box p {
+      font-size: 0.8rem;
+      color: var(--text-muted);
+      line-height: 1.45;
+      margin-bottom: 0.75rem;
+    }
+
+    .btn-export-html {
+      width: 100%;
+      background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+      color: #fff;
+      border: none;
+      padding: 0.85rem 1rem;
+      border-radius: 8px;
+      font-weight: 700;
+      font-size: 0.9rem;
+      cursor: pointer;
+      box-shadow: 0 6px 20px rgba(16, 185, 129, 0.25);
+      transition: transform 0.15s, filter 0.2s;
+    }
+
+    .btn-export-html:hover {
+      transform: translateY(-1px);
+      filter: brightness(1.08);
     }
 
     .cards-header {
@@ -1007,9 +978,7 @@
                   inset 0 0 20px color-mix(in srgb, var(--card-color, #6366f1) 18%, transparent);
     }
 
-    .game-card.already-drawn {
-      opacity: 0.55;
-    }
+    .game-card.already-drawn { opacity: 0.55; }
 
     .drawn-stamp {
       position: absolute;
@@ -1049,27 +1018,9 @@
       overflow: hidden;
     }
 
-    .card-visual img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-    }
-
-    .card-title {
-      font-size: 1rem;
-      font-weight: 700;
-      text-align: center;
-      margin-bottom: 0.45rem;
-      color: #fff;
-    }
-
-    .card-desc {
-      font-size: 0.8rem;
-      color: var(--text-muted);
-      text-align: center;
-      line-height: 1.35;
-      flex-grow: 1;
-    }
+    .card-visual img { width: 100%; height: 100%; object-fit: cover; }
+    .card-title { font-size: 1rem; font-weight: 700; text-align: center; margin-bottom: 0.45rem; color: #fff; }
+    .card-desc { font-size: 0.8rem; color: var(--text-muted); text-align: center; line-height: 1.35; flex-grow: 1; }
 
     .card-actions {
       display: grid;
@@ -1086,27 +1037,11 @@
       cursor: pointer;
     }
 
-    .btn-edit {
-      background: rgba(99, 102, 241, 0.14);
-      color: #a5b4fc;
-      border: 1px solid rgba(99, 102, 241, 0.3);
-    }
+    .btn-edit { background: rgba(99, 102, 241, 0.14); color: #a5b4fc; border: 1px solid rgba(99, 102, 241, 0.3); }
+    .btn-edit:hover { background: var(--accent); color: #fff; }
 
-    .btn-edit:hover {
-      background: var(--accent);
-      color: #fff;
-    }
-
-    .btn-delete {
-      background: rgba(239, 68, 68, 0.12);
-      color: #f87171;
-      border: 1px solid rgba(239, 68, 68, 0.25);
-    }
-
-    .btn-delete:hover {
-      background: var(--danger);
-      color: #fff;
-    }
+    .btn-delete { background: rgba(239, 68, 68, 0.12); color: #f87171; border: 1px solid rgba(239, 68, 68, 0.25); }
+    .btn-delete:hover { background: var(--danger); color: #fff; }
   </style>
 </head>
 <body>
@@ -1182,7 +1117,6 @@
         </div>
       </div>
 
-      <!-- Resultado do Sorteio de Campeões -->
       <div class="champ-stage" id="champ-stage">
         <div class="champ-placeholder">
           <span>⚔️</span>
@@ -1190,7 +1124,6 @@
         </div>
       </div>
 
-      <!-- Pool de Campeões (Permite banir/desativar campeões) -->
       <div class="pool-panel">
         <div class="pool-header">
           <h3>Pool de Campeões Disponíveis (<span id="pool-active-count">0</span> / <span id="pool-total-count">0</span>) — Clique para banir/desativar</h3>
@@ -1239,8 +1172,14 @@
 
             <button type="submit" class="btn btn-primary" id="btn-submit-card">+ Adicionar ao Baralho</button>
             <button type="button" id="btn-cancel-edit" class="btn btn-ghost" style="display: none;">Cancelar Edição</button>
-            <button type="button" id="btn-reset-examples" class="btn btn-ghost">Restaurar Cartas de Exemplo</button>
+            <button type="button" id="btn-reset-examples" class="btn btn-ghost">Restaurar Cartas Originais do Arquivo</button>
           </form>
+
+          <!-- Salvar Permanentemente no Código-Fonte -->
+          <div class="export-box">
+            <p><strong>Tornar Alterações Permanentes:</strong> Baixe o arquivo <code>index.html</code> reescrito com suas cartas atuais e substitua no GitHub/Vercel.</p>
+            <button type="button" class="btn-export-html" id="btn-export-html">💾 Baixar index.html Atualizado</button>
+          </div>
         </aside>
 
         <main>
@@ -1270,60 +1209,71 @@
     </div>
   </div>
 
-  <script>
+  <script id="app-script">
     const STORAGE_KEY = 'cblow_cards_v1';
+    const VERSION_KEY = 'cblow_deck_version_v1';
     const SESSION_KEY = 'cblow_session_drawn_v1';
 
+    /* === INICIO_DECK_OFICIAL === */
+    const DECK_VERSION = "v1";
     const DEFAULT_CARDS = [
       {
-        id: '1',
-        titulo: 'All Random Rankeada',
-        tag: 'CAOS TOTAL',
-        icone: '🎲',
-        cor: '#f59e0b',
-        descricao: 'Todos os jogadores devem jogar com campeões sorteados aleatoriamente na aba Campeões!'
+        "id": "1",
+        "titulo": "All Random Rankeada",
+        "tag": "CAOS TOTAL",
+        "icone": "🎲",
+        "cor": "#f59e0b",
+        "descricao": "Todos os jogadores devem jogar com campeões sorteados aleatoriamente na aba Campeões!"
       },
       {
-        id: '2',
-        titulo: 'Draft Invertido',
-        tag: 'CAOS NO DRAFT',
-        icone: '🔄',
-        cor: '#a855f7',
-        descricao: 'Cada equipe escolhe os 5 campeões que o time adversário será obrigado a jogar.'
+        "id": "2",
+        "titulo": "Draft Invertido",
+        "tag": "CAOS NO DRAFT",
+        "icone": "🔄",
+        "cor": "#a855f7",
+        "descricao": "Cada equipe escolhe os 5 campeões que o time adversário será obrigado a jogar."
       },
       {
-        id: '3',
-        titulo: 'Voz por Proximidade',
-        tag: 'COMUNICAÇÃO',
-        icone: '🎙️',
-        cor: '#06b6d4',
-        descricao: 'Os jogadores só podem se comunicar quando seus personagens estiverem próximos no mapa.'
+        "id": "3",
+        "titulo": "Voz por Proximidade",
+        "tag": "COMUNICAÇÃO",
+        "icone": "🎙️",
+        "cor": "#06b6d4",
+        "descricao": "Os jogadores só podem se comunicar quando seus personagens estiverem próximos no mapa."
       },
       {
-        id: '4',
-        titulo: 'Coach Presidencial',
-        tag: 'ESTRATÉGIA',
-        icone: '👔',
-        cor: '#3b82f6',
-        descricao: 'O técnico permanece na chamada durante toda a partida dando calls em tempo real.'
+        "id": "4",
+        "titulo": "Coach Presidencial",
+        "tag": "ESTRATÉGIA",
+        "icone": "👔",
+        "cor": "#3b82f6",
+        "descricao": "O técnico permanece na chamada durante toda a partida dando calls em tempo real."
       },
       {
-        id: '5',
-        titulo: 'Troca de Lanes',
-        tag: 'IMPROVISO',
-        icone: '🔀',
-        cor: '#10b981',
-        descricao: 'Após o fim do draft, os jogadores devem trocar de rota/função entre si.'
+        "id": "5",
+        "titulo": "Troca de Lanes",
+        "tag": "IMPROVISO",
+        "icone": "🔀",
+        "cor": "#10b981",
+        "descricao": "Após o fim do draft, os jogadores devem trocar de rota/função entre si."
       },
       {
-        id: '6',
-        titulo: 'Sem Ultimate',
-        tag: 'DESAFIO EXTREMO',
-        icone: '🚫',
-        cor: '#ef4444',
-        descricao: 'É estritamente proibido usar a habilidade Ultimate (R) nos primeiros 15 minutos.'
+        "id": "6",
+        "titulo": "Sem Ultimate",
+        "tag": "DESAFIO EXTREMO",
+        "icone": "🚫",
+        "cor": "#ef4444",
+        "descricao": "É estritamente proibido usar a habilidade Ultimate (R) nos primeiros 15 minutos."
       }
     ];
+    /* === FIM_DECK_OFICIAL === */
+
+    // Sincroniza versão oficial do código-fonte com o armazenamento local do navegador
+    const savedVersion = localStorage.getItem(VERSION_KEY);
+    if (savedVersion !== DECK_VERSION) {
+      localStorage.setItem(STORAGE_KEY, JSON.stringify(DEFAULT_CARDS));
+      localStorage.setItem(VERSION_KEY, DECK_VERSION);
+    }
 
     let cards = JSON.parse(localStorage.getItem(STORAGE_KEY)) || [...DEFAULT_CARDS];
     let drawnIds = JSON.parse(sessionStorage.getItem(SESSION_KEY)) || [];
@@ -1657,7 +1607,7 @@
       populateIdleTrack();
     });
 
-    /* ================= ABA 2: SORTEADOR DE CAMPEÕES (DATA DRAGON API) ================= */
+    /* ================= ABA 2: SORTEADOR DE CAMPEÕES ================= */
     const ROLES_LIST = ['TOP', 'JUNGLE', 'MID', 'ADC', 'SUPORTE'];
     const FALLBACK_CHAMPS = [
       'Aatrox', 'Ahri', 'Akali', 'Alistar', 'Amumu', 'Ashe', 'Blitzcrank', 'Caitlyn',
@@ -1814,7 +1764,6 @@
       sound.init();
       rollChampsBtn.disabled = true;
 
-      // Efeito rápido de embaralhamento com ticks sonoros antes de travar
       let shuffleSteps = 0;
       const maxSteps = 10;
 
@@ -1831,7 +1780,6 @@
         if (shuffleSteps >= maxSteps) {
           clearInterval(shuffleInterval);
 
-          // Seleção final definitiva (Fisher-Yates shuffle)
           const poolCopy = [...availablePool];
           for (let i = poolCopy.length - 1; i > 0; i--) {
             const j = Math.floor(Math.random() * (i + 1));
@@ -1849,7 +1797,6 @@
     rollChampsBtn.addEventListener('click', rollChampions);
     champModeSelect.addEventListener('change', renderDrawnChampions);
 
-    // Reroll individual de 1 campeão específico sem repetir os demais na tela
     champStageEl.addEventListener('click', (e) => {
       if (!e.target.classList.contains('btn-reroll-one')) return;
       const slotIdx = parseInt(e.target.dataset.slot, 10);
@@ -1883,6 +1830,7 @@
     const countEl = document.getElementById('card-count');
     const navCountEl = document.getElementById('nav-count');
     const resetExamplesBtn = document.getElementById('btn-reset-examples');
+    const exportHtmlBtn = document.getElementById('btn-export-html');
 
     function resetFormState() {
       form.reset();
@@ -1991,6 +1939,64 @@
       renderManagerCards();
       updateSessionUI();
       populateIdleTrack();
+    });
+
+    /* ================= GERADOR DO NOVO INDEX.HTML ================= */
+    exportHtmlBtn.addEventListener('click', () => {
+      // Clona o DOM atual e limpa estados dinâmicos para gerar um arquivo limpo
+      const docClone = document.documentElement.cloneNode(true);
+
+      const cloneTrack = docClone.querySelector('#roulette-track');
+      if (cloneTrack) {
+        cloneTrack.innerHTML = '';
+        cloneTrack.removeAttribute('style');
+      }
+
+      const cloneGrid = docClone.querySelector('#cards-grid');
+      if (cloneGrid) cloneGrid.innerHTML = '';
+
+      const clonePool = docClone.querySelector('#champ-pool-grid');
+      if (clonePool) clonePool.innerHTML = '';
+
+      const cloneHistory = docClone.querySelector('#history-list');
+      if (cloneHistory) {
+        cloneHistory.innerHTML = '<span class="history-empty">Nenhuma carta sorteada ainda nesta sessão.</span>';
+      }
+
+      const cloneModal = docClone.querySelector('#reveal-modal');
+      if (cloneModal) cloneModal.classList.remove('open');
+
+      const scriptEl = docClone.querySelector('#app-script');
+      if (scriptEl) {
+        const newVersion = 'v_' + Date.now();
+        const formattedCards = JSON.stringify(cards, null, 6)
+          .split('\n')
+          .map((line, i) => (i === 0 ? line : '    ' + line))
+          .join('\n');
+
+        const replacementBlock =
+          `/* === INICIO_DECK_OFICIAL === */\n` +
+          `    const DECK_VERSION = "${newVersion}";\n` +
+          `    const DEFAULT_CARDS = ${formattedCards};\n` +
+          `    /* === FIM_DECK_OFICIAL === */`;
+
+        scriptEl.textContent = scriptEl.textContent.replace(
+          /\/\* === INICIO_DECK_OFICIAL === \*\/[\s\S]*?\/\* === FIM_DECK_OFICIAL === \*\//,
+          replacementBlock
+        );
+      }
+
+      const finalHtml = '<!DOCTYPE html>\n' + docClone.outerHTML;
+      const blob = new Blob([finalHtml], { type: 'text/html;charset=utf-8' });
+      const url = URL.createObjectURL(blob);
+
+      const link = document.createElement('a');
+      link.href = url;
+      link.download = 'index.html';
+      document.body.appendChild(link);
+      link.click();
+      document.body.removeChild(link);
+      URL.revokeObjectURL(url);
     });
 
     // Inicialização completa
